@@ -1,0 +1,661 @@
+{
+ "schema_id": "snn_divergence_harness.report.v1",
+ "shape_cases": [
+  {
+   "case_id": "inconclusive-scope",
+   "expected_schema": "accept",
+   "input": {
+    "all_runs_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "limitations": [
+     "a structural fixture, not a measured result"
+    ],
+    "oracle_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "run_plan_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "schema_id": "snn_divergence_harness.report.v1",
+    "scopes": [
+     {
+      "endpoints": [
+       {
+        "endpoint_id": "mean-rate",
+        "equivalence_interval": {
+         "error_fraction": {
+          "denominator": "20",
+          "numerator": "1"
+         },
+         "lower": "-0.31",
+         "upper": "0.42"
+        },
+        "method": "welch_tost",
+        "point_estimate": "0.05",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "the confidence interval lies strictly inside the equivalence margins",
+        "verdict": "equivalent"
+       },
+       {
+        "endpoint_id": "per-run-mean-isi",
+        "method": "dkw_ks",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "too few independent runs for the declared distance threshold",
+        "verdict": "inconclusive"
+       }
+      ],
+      "reason": "one primary endpoint is inconclusive",
+      "scope_id": "lif-window-1",
+      "verdict": "inconclusive"
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "missing-owned-id",
+   "expected_schema": "refuse",
+   "input": {
+    "all_runs_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "limitations": [
+     "a structural fixture, not a measured result"
+    ],
+    "oracle_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "run_plan_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "scopes": [
+     {
+      "endpoints": [
+       {
+        "endpoint_id": "mean-rate",
+        "equivalence_interval": {
+         "error_fraction": {
+          "denominator": "20",
+          "numerator": "1"
+         },
+         "lower": "-0.31",
+         "upper": "0.42"
+        },
+        "method": "welch_tost",
+        "point_estimate": "0.05",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "the confidence interval lies strictly inside the equivalence margins",
+        "verdict": "equivalent"
+       },
+       {
+        "endpoint_id": "per-run-mean-isi",
+        "method": "dkw_ks",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "too few independent runs for the declared distance threshold",
+        "verdict": "inconclusive"
+       }
+      ],
+      "reason": "one primary endpoint is inconclusive",
+      "scope_id": "lif-window-1",
+      "verdict": "inconclusive"
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "oracle-identifier",
+   "expected_schema": "refuse",
+   "input": {
+    "all_runs_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "limitations": [
+     "a structural fixture, not a measured result"
+    ],
+    "oracle_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "run_plan_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "schema_id": "snn_divergence_harness.oracle.v1",
+    "scopes": [
+     {
+      "endpoints": [
+       {
+        "endpoint_id": "mean-rate",
+        "equivalence_interval": {
+         "error_fraction": {
+          "denominator": "20",
+          "numerator": "1"
+         },
+         "lower": "-0.31",
+         "upper": "0.42"
+        },
+        "method": "welch_tost",
+        "point_estimate": "0.05",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "the confidence interval lies strictly inside the equivalence margins",
+        "verdict": "equivalent"
+       },
+       {
+        "endpoint_id": "per-run-mean-isi",
+        "method": "dkw_ks",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "too few independent runs for the declared distance threshold",
+        "verdict": "inconclusive"
+       }
+      ],
+      "reason": "one primary endpoint is inconclusive",
+      "scope_id": "lif-window-1",
+      "verdict": "inconclusive"
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "missing-limitations",
+   "expected_schema": "refuse",
+   "input": {
+    "all_runs_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "oracle_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "run_plan_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "schema_id": "snn_divergence_harness.report.v1",
+    "scopes": [
+     {
+      "endpoints": [
+       {
+        "endpoint_id": "mean-rate",
+        "equivalence_interval": {
+         "error_fraction": {
+          "denominator": "20",
+          "numerator": "1"
+         },
+         "lower": "-0.31",
+         "upper": "0.42"
+        },
+        "method": "welch_tost",
+        "point_estimate": "0.05",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "the confidence interval lies strictly inside the equivalence margins",
+        "verdict": "equivalent"
+       },
+       {
+        "endpoint_id": "per-run-mean-isi",
+        "method": "dkw_ks",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "too few independent runs for the declared distance threshold",
+        "verdict": "inconclusive"
+       }
+      ],
+      "reason": "one primary endpoint is inconclusive",
+      "scope_id": "lif-window-1",
+      "verdict": "inconclusive"
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "no-scope",
+   "expected_schema": "refuse",
+   "input": {
+    "all_runs_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "limitations": [
+     "a structural fixture, not a measured result"
+    ],
+    "oracle_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "run_plan_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "schema_id": "snn_divergence_harness.report.v1",
+    "scopes": []
+   }
+  },
+  {
+   "case_id": "unknown-scope-verdict",
+   "expected_schema": "refuse",
+   "input": {
+    "all_runs_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "limitations": [
+     "a structural fixture, not a measured result"
+    ],
+    "oracle_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "run_plan_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "schema_id": "snn_divergence_harness.report.v1",
+    "scopes": [
+     {
+      "endpoints": [
+       {
+        "endpoint_id": "mean-rate",
+        "equivalence_interval": {
+         "error_fraction": {
+          "denominator": "20",
+          "numerator": "1"
+         },
+         "lower": "-0.31",
+         "upper": "0.42"
+        },
+        "method": "welch_tost",
+        "point_estimate": "0.05",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "the confidence interval lies strictly inside the equivalence margins",
+        "verdict": "equivalent"
+       },
+       {
+        "endpoint_id": "per-run-mean-isi",
+        "method": "dkw_ks",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "too few independent runs for the declared distance threshold",
+        "verdict": "inconclusive"
+       }
+      ],
+      "reason": "one primary endpoint is inconclusive",
+      "scope_id": "lif-window-1",
+      "verdict": "pass"
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "endpoint-without-reason",
+   "expected_schema": "refuse",
+   "input": {
+    "all_runs_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "limitations": [
+     "a structural fixture, not a measured result"
+    ],
+    "oracle_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "run_plan_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "schema_id": "snn_divergence_harness.report.v1",
+    "scopes": [
+     {
+      "endpoints": [
+       {
+        "endpoint_id": "mean-rate",
+        "equivalence_interval": {
+         "error_fraction": {
+          "denominator": "20",
+          "numerator": "1"
+         },
+         "lower": "-0.31",
+         "upper": "0.42"
+        },
+        "method": "welch_tost",
+        "point_estimate": "0.05",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "the confidence interval lies strictly inside the equivalence margins",
+        "verdict": "equivalent"
+       },
+       {
+        "endpoint_id": "per-run-mean-isi",
+        "method": "dkw_ks",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "verdict": "inconclusive"
+       }
+      ],
+      "reason": "one primary endpoint is inconclusive",
+      "scope_id": "lif-window-1",
+      "verdict": "inconclusive"
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "unknown-endpoint-member",
+   "expected_schema": "refuse",
+   "input": {
+    "all_runs_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "limitations": [
+     "a structural fixture, not a measured result"
+    ],
+    "oracle_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "run_plan_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "schema_id": "snn_divergence_harness.report.v1",
+    "scopes": [
+     {
+      "endpoints": [
+       {
+        "endpoint_id": "mean-rate",
+        "equivalence_interval": {
+         "error_fraction": {
+          "denominator": "20",
+          "numerator": "1"
+         },
+         "lower": "-0.31",
+         "upper": "0.42"
+        },
+        "method": "welch_tost",
+        "point_estimate": "0.05",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "the confidence interval lies strictly inside the equivalence margins",
+        "verdict": "equivalent"
+       },
+       {
+        "endpoint_id": "per-run-mean-isi",
+        "method": "dkw_ks",
+        "p_value": "0.2",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "too few independent runs for the declared distance threshold",
+        "verdict": "inconclusive"
+       }
+      ],
+      "reason": "one primary endpoint is inconclusive",
+      "scope_id": "lif-window-1",
+      "verdict": "inconclusive"
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "zero-error-numerator",
+   "expected_schema": "refuse",
+   "input": {
+    "all_runs_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "limitations": [
+     "a structural fixture, not a measured result"
+    ],
+    "oracle_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "run_plan_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "schema_id": "snn_divergence_harness.report.v1",
+    "scopes": [
+     {
+      "endpoints": [
+       {
+        "endpoint_id": "mean-rate",
+        "equivalence_interval": {
+         "error_fraction": {
+          "denominator": "20",
+          "numerator": "0"
+         },
+         "lower": "-0.31",
+         "upper": "0.42"
+        },
+        "method": "welch_tost",
+        "point_estimate": "0.05",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "the confidence interval lies strictly inside the equivalence margins",
+        "verdict": "equivalent"
+       },
+       {
+        "endpoint_id": "per-run-mean-isi",
+        "method": "dkw_ks",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "too few independent runs for the declared distance threshold",
+        "verdict": "inconclusive"
+       }
+      ],
+      "reason": "one primary endpoint is inconclusive",
+      "scope_id": "lif-window-1",
+      "verdict": "inconclusive"
+     }
+    ]
+   }
+  },
+  {
+   "case_id": "non-decimal-estimate",
+   "expected_schema": "refuse",
+   "input": {
+    "all_runs_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "limitations": [
+     "a structural fixture, not a measured result"
+    ],
+    "oracle_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "run_plan_ref": {
+     "byte_length": "0",
+     "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "digest_basis": "raw_bytes",
+     "media_type": "application/json"
+    },
+    "schema_id": "snn_divergence_harness.report.v1",
+    "scopes": [
+     {
+      "endpoints": [
+       {
+        "endpoint_id": "mean-rate",
+        "equivalence_interval": {
+         "error_fraction": {
+          "denominator": "20",
+          "numerator": "1"
+         },
+         "lower": "-0.31",
+         "upper": "0.42"
+        },
+        "method": "welch_tost",
+        "point_estimate": "0x1f",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "the confidence interval lies strictly inside the equivalence margins",
+        "verdict": "equivalent"
+       },
+       {
+        "endpoint_id": "per-run-mean-isi",
+        "method": "dkw_ks",
+        "raw_run_summaries_ref": {
+         "byte_length": "0",
+         "digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+         "digest_basis": "raw_bytes",
+         "media_type": "application/json"
+        },
+        "reason": "too few independent runs for the declared distance threshold",
+        "verdict": "inconclusive"
+       }
+      ],
+      "reason": "one primary endpoint is inconclusive",
+      "scope_id": "lif-window-1",
+      "verdict": "inconclusive"
+     }
+    ]
+   }
+  }
+ ],
+ "source": "authored for this unit from the reviewed schema draft; the design has no vector specification for this schema"
+}

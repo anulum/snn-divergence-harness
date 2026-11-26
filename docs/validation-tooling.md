@@ -186,3 +186,22 @@ Run a single named check as its own scoped operation with .venv/bin/python tools
 ::: workflow_rules
 
 ::: workflow_yaml
+
+## Divergence wire schemas
+
+The repository hosts the `snn_divergence_harness.oracle.v1` and `snn_divergence_harness.report.v1` wire schemas under `schemas/`, as their reviewed designs with the identifier `urn:gotm:schema:<schema_id>` (the designs carry the draft prefix `urn:gotm:design:`; nothing else differs). Neither refers to another resource; each is checked against its SHA-256 pin before use, and the validator's registry holds only the selected schema. A record is checked with:
+
+    .venv/bin/python tools/divergence_schema.py snn_divergence_harness.oracle.v1 oracle.json
+    .venv/bin/python tools/divergence_schema.py snn_divergence_harness.report.v1 report.json
+
+It prints exactly one canonical JSON object (sorted members, no insignificant space, ASCII) and exits 0 when the record is structurally admissible, 1 with the located issues when it is not, 2 on a usage error and 3 when the pinned schema is missing or altered. There is no help option, so nothing else is printed.
+
+Each issue has an RFC 6901 pointer into the record, a keyword and an authored message; no parser or library text and no text from the record reaches a message. Input that is not strict, bounded JSON is one issue at the root, with the keyword `json` (not UTF-8, not exactly one JSON value, a repeated member name, NaN or Infinity, a lone surrogate) or `limit` (more than 4 MiB, nesting deeper than 64, an integer outside the IEEE 754 safe range, a number outside the binary64 range). A schema failure names its keyword and its keyword path in the pinned schema, and a missing required member is named from the schema. A caller of `validate` may tighten the byte and depth bounds but never loosen them, and no input makes it raise.
+
+The design has no vector specification for these two schemas, so the fixtures in `tests/fixtures/` are authored from the schemas: admissible records for each method and verdict shape, and one record per structural rule, each with its exact expected issues.
+
+The schemas and the validator live at the repository root (`schemas/`, `tools/`) because this repository has no installable package; a repository with a package keeps its schemas inside the package instead.
+
+Structural admission is not acceptance: the margins, power, statistical tests and verdicts still need the harness's domain implementation, which does not exist yet.
+
+::: divergence_schema

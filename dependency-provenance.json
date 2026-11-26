@@ -2886,7 +2886,7 @@
         "typing-extensions>=4.4.0; python_version < '3.13'"
       ],
       "requires_python": ">=3.10",
-      "role": "transitive",
+      "role": "direct",
       "source_artifact": {
         "bytes": 26766,
         "filename": "referencing-0.37.0-py3-none-any.whl",
@@ -3745,7 +3745,7 @@
       "Makefile": "2fee781afc6fd5fd7a4a476688883c95841fbf1fdf4bce96f7a89a8373c5109b",
       "native-tool-provenance.json": "01d5c24ecd6ff66e89a69e24b83c68ad05c96f8d1cca8d69877d0ce4d98f4848",
       "pyproject.toml": "c6c3d58ff353d63630124c88d2da6bbc4cb619db5c3a2e50ae89ff579d2d0e8a",
-      "requirements-dev.in": "32c59bf9dcb26ba9cec649ec089a0749f3d21c5d9be84bc19d0e23d10dbc9462",
+      "requirements-dev.in": "f336998ba3b1edbb44402b601e20d849b1ddd8f3d1e7ddee5d8e88629f61a65f",
       "requirements-dev.txt": "75037d08bc6461aa52e713c7fd3122ff9944160eb50ccbb660d6c180cb41ce44",
       "requirements-rejection.in": "6216dae559cfba2920480df3f41a19518064a5b63858a58b929b9290f46c2b1f",
       "requirements-rejection.txt": "32ca713b3a14b4e8b1b9c9157241b6edc5a1dacdb387c91047b06275eecbfd51",

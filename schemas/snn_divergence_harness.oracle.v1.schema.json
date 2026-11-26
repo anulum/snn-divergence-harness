@@ -1,0 +1,500 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_id": {
+      "const": "snn_divergence_harness.oracle.v1"
+    },
+    "profile_id": {
+      "const": "divergence_statistical_profile_v1"
+    },
+    "family_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "k_claim_scopes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "m_primary_endpoints": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "alpha_total_agreement": {
+      "const": "0.05"
+    },
+    "alpha_total_divergence": {
+      "const": "0.05"
+    },
+    "joint_power_target": {
+      "const": "0.90"
+    },
+    "scopes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "scope_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "backend_pair": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "model_input_ref": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "digest": {
+                "type": "string",
+                "pattern": "^sha256:[0-9a-f]{64}$"
+              },
+              "byte_length": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)$",
+                "maxLength": 256
+              },
+              "media_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "digest_basis": {
+                "enum": [
+                  "raw_bytes",
+                  "jcs_content"
+                ]
+              },
+              "schema_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "digest",
+              "byte_length",
+              "media_type",
+              "digest_basis"
+            ]
+          },
+          "observation_window_ref": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "digest": {
+                "type": "string",
+                "pattern": "^sha256:[0-9a-f]{64}$"
+              },
+              "byte_length": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)$",
+                "maxLength": 256
+              },
+              "media_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "digest_basis": {
+                "enum": [
+                  "raw_bytes",
+                  "jcs_content"
+                ]
+              },
+              "schema_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "digest",
+              "byte_length",
+              "media_type",
+              "digest_basis"
+            ]
+          },
+          "seed_plan_ref": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "digest": {
+                "type": "string",
+                "pattern": "^sha256:[0-9a-f]{64}$"
+              },
+              "byte_length": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)$",
+                "maxLength": 256
+              },
+              "media_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "digest_basis": {
+                "enum": [
+                  "raw_bytes",
+                  "jcs_content"
+                ]
+              },
+              "schema_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "digest",
+              "byte_length",
+              "media_type",
+              "digest_basis"
+            ]
+          },
+          "endpoints": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "endpoint_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "estimand": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "unit": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "method": {
+                  "enum": [
+                    "paired_tost",
+                    "welch_tost",
+                    "dkw_ks"
+                  ]
+                },
+                "lower_margin": {
+                  "type": "string",
+                  "pattern": "^-?(0|[1-9][0-9]*)([.][0-9]+)?(e[+-]?[0-9]+)?$",
+                  "maxLength": 256
+                },
+                "upper_margin": {
+                  "type": "string",
+                  "pattern": "^-?(0|[1-9][0-9]*)([.][0-9]+)?(e[+-]?[0-9]+)?$",
+                  "maxLength": 256
+                },
+                "distance_threshold": {
+                  "type": "string",
+                  "pattern": "^-?(0|[1-9][0-9]*)([.][0-9]+)?(e[+-]?[0-9]+)?$",
+                  "maxLength": 256
+                },
+                "assumptions": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "n_a": {
+                  "type": "integer",
+                  "minimum": 2,
+                  "maximum": 9007199254740991
+                },
+                "n_b": {
+                  "type": "integer",
+                  "minimum": 2,
+                  "maximum": 9007199254740991
+                },
+                "pairing_ref": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "digest": {
+                      "type": "string",
+                      "pattern": "^sha256:[0-9a-f]{64}$"
+                    },
+                    "byte_length": {
+                      "type": "string",
+                      "pattern": "^(0|[1-9][0-9]*)$",
+                      "maxLength": 256
+                    },
+                    "media_type": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "digest_basis": {
+                      "enum": [
+                        "raw_bytes",
+                        "jcs_content"
+                      ]
+                    },
+                    "schema_id": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "digest",
+                    "byte_length",
+                    "media_type",
+                    "digest_basis"
+                  ]
+                },
+                "pilot_power_ref": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "digest": {
+                      "type": "string",
+                      "pattern": "^sha256:[0-9a-f]{64}$"
+                    },
+                    "byte_length": {
+                      "type": "string",
+                      "pattern": "^(0|[1-9][0-9]*)$",
+                      "maxLength": 256
+                    },
+                    "media_type": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "digest_basis": {
+                      "enum": [
+                        "raw_bytes",
+                        "jcs_content"
+                      ]
+                    },
+                    "schema_id": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "digest",
+                    "byte_length",
+                    "media_type",
+                    "digest_basis"
+                  ]
+                }
+              },
+              "required": [
+                "endpoint_id",
+                "estimand",
+                "unit",
+                "method",
+                "assumptions",
+                "n_a",
+                "n_b",
+                "pilot_power_ref"
+              ],
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "method": {
+                        "const": "dkw_ks"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "distance_threshold"
+                    ],
+                    "not": {
+                      "anyOf": [
+                        {
+                          "required": [
+                            "lower_margin"
+                          ]
+                        },
+                        {
+                          "required": [
+                            "upper_margin"
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "else": {
+                    "required": [
+                      "lower_margin",
+                      "upper_margin"
+                    ],
+                    "not": {
+                      "required": [
+                        "distance_threshold"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "method": {
+                        "const": "paired_tost"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "pairing_ref"
+                    ]
+                  },
+                  "else": {
+                    "not": {
+                      "required": [
+                        "pairing_ref"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "minItems": 1
+          },
+          "exclusion_rule_ref": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "digest": {
+                "type": "string",
+                "pattern": "^sha256:[0-9a-f]{64}$"
+              },
+              "byte_length": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)$",
+                "maxLength": 256
+              },
+              "media_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "digest_basis": {
+                "enum": [
+                  "raw_bytes",
+                  "jcs_content"
+                ]
+              },
+              "schema_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "digest",
+              "byte_length",
+              "media_type",
+              "digest_basis"
+            ]
+          },
+          "stopping_rule": {
+            "const": "fixed_sample_no_optional_stopping"
+          },
+          "joint_power_ref": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "digest": {
+                "type": "string",
+                "pattern": "^sha256:[0-9a-f]{64}$"
+              },
+              "byte_length": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)$",
+                "maxLength": 256
+              },
+              "media_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "digest_basis": {
+                "enum": [
+                  "raw_bytes",
+                  "jcs_content"
+                ]
+              },
+              "schema_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "digest",
+              "byte_length",
+              "media_type",
+              "digest_basis"
+            ]
+          }
+        },
+        "required": [
+          "scope_id",
+          "backend_pair",
+          "model_input_ref",
+          "observation_window_ref",
+          "seed_plan_ref",
+          "endpoints",
+          "exclusion_rule_ref",
+          "stopping_rule",
+          "joint_power_ref"
+        ]
+      },
+      "minItems": 1
+    },
+    "numerical_method_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "byte_length": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "maxLength": 256
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "digest_basis": {
+          "enum": [
+            "raw_bytes",
+            "jcs_content"
+          ]
+        },
+        "schema_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "digest",
+        "byte_length",
+        "media_type",
+        "digest_basis"
+      ]
+    }
+  },
+  "required": [
+    "schema_id",
+    "profile_id",
+    "family_id",
+    "k_claim_scopes",
+    "m_primary_endpoints",
+    "alpha_total_agreement",
+    "alpha_total_divergence",
+    "joint_power_target",
+    "scopes",
+    "numerical_method_ref"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gotm:schema:snn_divergence_harness.oracle.v1"
+}

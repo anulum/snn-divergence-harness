@@ -12,6 +12,7 @@ SNN-DIVERGENCE-HARNESS — repository foundation
 
 ## [Unreleased]
 
+- Host the `snn_divergence_harness.oracle.v1` and `snn_divergence_harness.report.v1` wire schemas under `schemas/`, as their reviewed designs with the identifier in the `urn:gotm:schema:` namespace. `tools/divergence_schema.py` validates a record's exact bytes against the selected schema offline: strict JSON first (UTF-8, no repeated member, no NaN or Infinity, no lone surrogate, integers within the IEEE 754 safe range, finite numbers, at most 4 MiB and 64 levels), then Draft 2020-12 with the schema checked against its SHA-256 pin. Every issue is located and worded by the tool, never by the parser or the record, and no input makes it raise. As a program it prints one canonical JSON object and exits 0, 1, 2 or 3. The design has no vector specification for these schemas, so the fixtures are authored from them, each case with its exact expected issues. This is structural validation only; no comparison is run.
 - Align the development lock and six workflow bootstraps with uv 0.13.4, certifi 2026.10.19 and virtualenv 21.14.9. Keep the existing local Python build distinct from the newer build selected during a fresh bootstrap.
 - Use the shared uv package cache in local development instructions.
 

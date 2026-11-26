@@ -120,6 +120,16 @@ PUBLIC_PATHS = REQUIRED_PATHS | frozenset(
         "tools/workflow_yaml.py",
         "workflow-provenance.json",
         "workflow-provenance.json.license",
+        "schemas/snn_divergence_harness.oracle.v1.schema.json",
+        "schemas/snn_divergence_harness.oracle.v1.schema.json.license",
+        "schemas/snn_divergence_harness.report.v1.schema.json",
+        "schemas/snn_divergence_harness.report.v1.schema.json.license",
+        "tests/fixtures/snn_divergence_harness.oracle.v1.shape_cases.json",
+        "tests/fixtures/snn_divergence_harness.oracle.v1.shape_cases.json.license",
+        "tests/fixtures/snn_divergence_harness.report.v1.shape_cases.json",
+        "tests/fixtures/snn_divergence_harness.report.v1.shape_cases.json.license",
+        "tests/test_divergence_schema.py",
+        "tools/divergence_schema.py",
     )
 )
 
