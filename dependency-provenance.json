@@ -2,7 +2,7 @@
   "format": "snn-divergence-harness.development-dependency-provenance.v1",
   "graph_validation": {
     "all_active_constraints_satisfied": true,
-    "direct_count": 24,
+    "direct_count": 25,
     "installed_count": 103,
     "method": "Independent packaging requirement/marker evaluation, fixed-point extra closure and version checks from direct inputs.",
     "reachable_count": 103
@@ -443,27 +443,25 @@
       "active_extras": [
         "toml"
       ],
-      "installed_metadata_path": "coverage-7.16.2.dist-info/METADATA",
-      "installed_metadata_sha256": "a5447449aa5b0b5a8b7c6a800434623a70c316750fcdde7ebd5b0b41fe756f99",
+      "installed_metadata_path": "coverage-7.17.3.dist-info/METADATA",
+      "installed_metadata_sha256": "ac6938a9d5c0b269d71e8bb739da11ef9fabf4f25f944b4d9cd5025d4873354c",
       "licence_classifiers": [],
       "licence_expression": null,
       "licence_label": "Apache-2.0",
       "name": "coverage",
       "purpose": "Statement and branch measurement including real subprocesses.",
-      "requires_dist": [
-        "tomli; python_full_version <= \"3.11.0a6\" and extra == \"toml\""
-      ],
-      "requires_python": ">=3.10",
+      "requires_dist": [],
+      "requires_python": ">=3.11",
       "role": "direct",
       "source_artifact": {
-        "bytes": 257955,
-        "filename": "coverage-7.16.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+        "bytes": 262996,
+        "filename": "coverage-7.17.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "4358b9c8c0125b460407f3017c6cce8156e904b32772c5630d27112f52bdbfe5",
-        "url": "https://files.pythonhosted.org/packages/1d/56/6785397d07c29c8e70fbb9a07e97d062b43c21ffc5f12385917847f09f63/coverage-7.16.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
+        "sha256": "222bc51858b0f64cb15d51380541712f8d5dc9bb5ce4fd9828bf466503d6debb",
+        "url": "https://files.pythonhosted.org/packages/f9/81/287400710ece16ca6421593c6426b1dcf43809466bfe8fe143857fc8e34f/coverage-7.17.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
       },
-      "source_metadata_observation_sha256": "0d31972356705dff010938f4de1bc47ed0277a05e45dbc303c5c0cb6a055add6",
-      "version": "7.16.2"
+      "source_metadata_observation_sha256": "a520c0deb6f5c0aa8f27aa99e85ae6eeda4c8d9d796202d72bf1b3a1651edbf7",
+      "version": "7.17.3"
     },
     {
       "active_dependencies": [
@@ -1232,8 +1230,8 @@
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "markdown-3.11.dist-info/METADATA",
-      "installed_metadata_sha256": "84a4d674fdc3fc155d45301db416b52c4268e9d6def1a06e186c25472fbbbcb8",
+      "installed_metadata_path": "markdown-3.11.3.dist-info/METADATA",
+      "installed_metadata_sha256": "906385e1715d9d55b69b1e0987c6a6a01249526f3961981cf431951ca3ed10a3",
       "licence_classifiers": [],
       "licence_expression": "BSD-3-Clause",
       "licence_label": null,
@@ -1254,14 +1252,14 @@
       "requires_python": ">=3.11",
       "role": "direct",
       "source_artifact": {
-        "bytes": 111296,
-        "filename": "markdown-3.11-py3-none-any.whl",
+        "bytes": 116758,
+        "filename": "markdown-3.11.3-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "cd6c89e7eb308c8b332ed673215a52d208a43f8bacc030b1419376129408719e",
-        "url": "https://files.pythonhosted.org/packages/ec/1e/32971905a7ab47f8b66866ed949fa48b104ba1c4a6fa57794c4f2c4b2cb8/markdown-3.11-py3-none-any.whl"
+        "sha256": "e1a31a112232504d753e5c01bb8c2de90d3f0ba986b063e10770cf7695b09e73",
+        "url": "https://files.pythonhosted.org/packages/81/6f/1fa8970e960e5c832874399e6efa564870ade8206d57fef5d5e296b834f5/markdown-3.11.3-py3-none-any.whl"
       },
-      "source_metadata_observation_sha256": "64440b6e62d043647e9529ab7e6e79a175524c142fcfbaa6ae1ab08b92f8ec18",
-      "version": "3.11"
+      "source_metadata_observation_sha256": "7d6c76e4bfda8edbf8b1a19fccc4637ed44cb315eed7b8ae78a27f6f969a75a2",
+      "version": "3.11.3"
     },
     {
       "active_dependencies": [
@@ -1416,7 +1414,7 @@
         {
           "requirement": "markdown>=3.3.6",
           "selected_name": "markdown",
-          "selected_version": "3.11"
+          "selected_version": "3.11.3"
         },
         {
           "requirement": "markupsafe>=2.0.1",
@@ -1518,7 +1516,7 @@
         {
           "requirement": "Markdown>=3.3",
           "selected_name": "markdown",
-          "selected_version": "3.11"
+          "selected_version": "3.11.3"
         },
         {
           "requirement": "markupsafe>=2.0.1",
@@ -1627,7 +1625,7 @@
         {
           "requirement": "markdown>=3.2",
           "selected_name": "markdown",
-          "selected_version": "3.11"
+          "selected_version": "3.11.3"
         },
         {
           "requirement": "mkdocs-material-extensions>=1.3",
@@ -1737,7 +1735,7 @@
         {
           "requirement": "Markdown>=3.6",
           "selected_name": "markdown",
-          "selected_version": "3.11"
+          "selected_version": "3.11.3"
         },
         {
           "requirement": "MarkupSafe>=1.1",
@@ -2476,7 +2474,7 @@
         {
           "requirement": "markdown>=3.6",
           "selected_name": "markdown",
-          "selected_version": "3.11"
+          "selected_version": "3.11.3"
         },
         {
           "requirement": "pyyaml",
@@ -2601,7 +2599,7 @@
         {
           "requirement": "coverage[toml]>=7.10.6",
           "selected_name": "coverage",
-          "selected_version": "7.16.2"
+          "selected_version": "7.17.3"
         },
         {
           "requirement": "pluggy>=1.2",
@@ -3185,8 +3183,8 @@
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "ruff-0.16.10.dist-info/METADATA",
-      "installed_metadata_sha256": "2f914c8907d59fc48255be1689e1edca6679a52962fa321fb6ddea08b4a25046",
+      "installed_metadata_path": "ruff-0.17.6.dist-info/METADATA",
+      "installed_metadata_sha256": "1c69fd41fc379184e6a05c90249589cf7289fb6548219aba2ea5a53594bcdad8",
       "licence_classifiers": [],
       "licence_expression": "MIT",
       "licence_label": null,
@@ -3196,14 +3194,14 @@
       "requires_python": ">=3.7",
       "role": "direct",
       "source_artifact": {
-        "bytes": 10387968,
-        "filename": "ruff-0.16.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "bytes": 10645279,
+        "filename": "ruff-0.17.6-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "f33f43a864a8483eebd160e713336c8bab02c934feaff0a33cf5ccb41546d09a",
-        "url": "https://files.pythonhosted.org/packages/e4/03/17234145f302a645a123e8c3bb2411ecf4669fbc350de3b0d803230a1729/ruff-0.16.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+        "sha256": "aa3b08254a732acba246891089a152c47c5733dc36b8ecb76ce8602f8326e5e4",
+        "url": "https://files.pythonhosted.org/packages/be/48/3df7d81249fd69ee6a49519b149fb5d11e13118fd7d0e8d65329a237087b/ruff-0.17.6-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
       },
-      "source_metadata_observation_sha256": "e213637986ba1840e0db26cf41367fd5e4bdf0888e0d148ffd8a3b9a2a75a2f0",
-      "version": "0.16.10"
+      "source_metadata_observation_sha256": "7fb5685cc4ff06971b70776f83b05ba21100b6b8c7bd5c8b1a7edb3222a072d2",
+      "version": "0.17.6"
     },
     {
       "active_dependencies": [],
@@ -3360,8 +3358,8 @@
         }
       ],
       "active_extras": [],
-      "installed_metadata_path": "types_jsonschema-4.26.0.20260518.dist-info/METADATA",
-      "installed_metadata_sha256": "7af18c9d3615313f0ac672f074ca2e53c3db69613a802ff7935d90dbeba56063",
+      "installed_metadata_path": "types_jsonschema-4.26.0.20261006.dist-info/METADATA",
+      "installed_metadata_sha256": "d884e5d020cc748715369e92fd4a49bd273980ff4e7f5864f3575d4c1f190da6",
       "licence_classifiers": [],
       "licence_expression": "Apache-2.0",
       "licence_label": null,
@@ -3373,20 +3371,20 @@
       "requires_python": ">=3.10",
       "role": "direct",
       "source_artifact": {
-        "bytes": 16072,
-        "filename": "types_jsonschema-4.26.0.20260518-py3-none-any.whl",
+        "bytes": 16113,
+        "filename": "types_jsonschema-4.26.0.20261006-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "30b30a518c7fe335df85c919fcbcc631b69c03d4a4b5b632fa916bea03065307",
-        "url": "https://files.pythonhosted.org/packages/07/d5/134f8a147dcecda10db7f60cfc6af0578a25a5c53c87b3907a64385e0184/types_jsonschema-4.26.0.20260518-py3-none-any.whl"
+        "sha256": "29301f4e65e3928540cdf5e23ad716e38bb0c0b416a48dada213edd3d70206ec",
+        "url": "https://files.pythonhosted.org/packages/8b/a0/4f2e3c0dc3d5cad958006f2e0307065cc8fe4fbf0393ff0b69d55ee9bbe5/types_jsonschema-4.26.0.20261006-py3-none-any.whl"
       },
-      "source_metadata_observation_sha256": "a7e3d4e8754ff32224627d3b22b8a8f792beeea7d7d278540a22f044a6cdbed3",
-      "version": "4.26.0.20260518"
+      "source_metadata_observation_sha256": "7a4ac1d302f9117c37394c384f13b91a91b5d63d3ea4bab0d132f41e1beb7518",
+      "version": "4.26.0.20261006"
     },
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "types_markdown-3.10.2.20260712.dist-info/METADATA",
-      "installed_metadata_sha256": "fee42e3e71c4a1e1637f0d7a2b30231a5ac535eb5668d684f7c79f657051a0d3",
+      "installed_metadata_path": "types_markdown-3.11.3.20261108.dist-info/METADATA",
+      "installed_metadata_sha256": "d82dc11e03fc12b446747bce63cc06f134301dfe92d7b6c4c9cd9cb384640ebb",
       "licence_classifiers": [],
       "licence_expression": "Apache-2.0",
       "licence_label": null,
@@ -3396,14 +3394,14 @@
       "requires_python": ">=3.10",
       "role": "direct",
       "source_artifact": {
-        "bytes": 25842,
-        "filename": "types_markdown-3.10.2.20260712-py3-none-any.whl",
+        "bytes": 26452,
+        "filename": "types_markdown-3.11.3.20261108-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "a551ddedde46e0eaca7059aa3d0e42db71afe2b53d8b58f72f2de63f3284f625",
-        "url": "https://files.pythonhosted.org/packages/9f/ea/a8dc2c8977870d27b8b44c4ba2952d765f9d39626e42d0083c871c1c1ebf/types_markdown-3.10.2.20260712-py3-none-any.whl"
+        "sha256": "f906be98f35c745906ce2b88bd803f5e2af78d2f2f146d700110152ac20ffc38",
+        "url": "https://files.pythonhosted.org/packages/01/c8/d6538cf551ca721782891de6455a129679eab0d2fedd39570e66e5057c77/types_markdown-3.11.3.20261108-py3-none-any.whl"
       },
-      "source_metadata_observation_sha256": "05a624369983613f07ce7c10fa79d82fd6fe716235c7a9c6781c511a47d52655",
-      "version": "3.10.2.20260712"
+      "source_metadata_observation_sha256": "accadcc75de7be43f9b1f1ff17bbf0800b48a40875af391e95a255d44b20d176",
+      "version": "3.11.3.20261108"
     },
     {
       "active_dependencies": [],
@@ -3734,22 +3732,22 @@
     ],
     "file_sha256": {
       ".github/dependabot.yml": "f6faa77e071af5b1e803946d930ae64bde7dfb09ce42d2f38b0f5a08a4c37800",
-      ".github/workflows/ci.yml": "bbc6e11fa9b6bd14e298e9a671e5e346ce39f9fcc4fe891a4439d9cd4640c00e",
-      ".github/workflows/codeql.yml": "0adf8d3268d7571a3afc7873ac92fb5e17d301f3d4f1330bac7e3ce3a882f97a",
-      ".github/workflows/docs.yml": "e50df51c3d80919d261da68254bb034b3ca517a5854688456425515944fc5fd9",
-      ".github/workflows/pre-commit.yml": "7dab37ad1d50137e141f7aa4163eb8ba6b94edcc4837f7f0a4c180b321206e7c",
-      ".github/workflows/sbom.yml": "8f0cff07d92c314597c5e2e9203ebcc62e81195c55e95c90021b51e7cc5a505b",
+      ".github/workflows/ci.yml": "232c08383bac2a228042fc5ada76b3f3c4e8f193d796cb99260704f436843a17",
+      ".github/workflows/codeql.yml": "fb936a1d527caf96f38bc58fcfa75b9749cd42cda831ccc61224e4c9b830ef3a",
+      ".github/workflows/docs.yml": "83060b358b91b3a44e854300aa6dc8a2e7c553686dd340dc4a4ee2ab20162e93",
+      ".github/workflows/pre-commit.yml": "211d60d17789fd78895dfed629bd4e7eda67207a9999830d2e31898d6ea08a2a",
+      ".github/workflows/sbom.yml": "6cd4d122fe96161f118d17eec2a0ef5d33959b422d4efbc1603cf420cae39465",
       ".github/workflows/scorecard.yml": "3c75a332351caf7e20d1d77c4304191a60c1d6d2f69c342f9bd4c471bfa695cc",
-      ".github/workflows/security-audit.yml": "d6bf06e0d3e005f7ce11324aaac23155236c154e96ac04425a650d6e29495926",
+      ".github/workflows/security-audit.yml": "10cbe5420ba0a85620eecc7b66528617b6c80ea130971b68dfe81572a668ff1e",
       ".pre-commit-config.yaml": "d29a4d15387baa7681c60d0ef7a53d59272e1d9a020a76d8a144f2965187f706",
       "Makefile": "2fee781afc6fd5fd7a4a476688883c95841fbf1fdf4bce96f7a89a8373c5109b",
       "native-tool-provenance.json": "01d5c24ecd6ff66e89a69e24b83c68ad05c96f8d1cca8d69877d0ce4d98f4848",
       "pyproject.toml": "c6c3d58ff353d63630124c88d2da6bbc4cb619db5c3a2e50ae89ff579d2d0e8a",
-      "requirements-dev.in": "f336998ba3b1edbb44402b601e20d849b1ddd8f3d1e7ddee5d8e88629f61a65f",
-      "requirements-dev.txt": "9dd5eab5757abfa518125a00ea458b394ebb2612b4b13152cebb1a13408fba24",
-      "requirements-rejection.in": "6216dae559cfba2920480df3f41a19518064a5b63858a58b929b9290f46c2b1f",
-      "requirements-rejection.txt": "32ca713b3a14b4e8b1b9c9157241b6edc5a1dacdb387c91047b06275eecbfd51",
-      "workflow-provenance.json": "6d2ecb535339f7988df4c01796d9981a4c032b45914cc01746f4bf114bd9963a"
+      "requirements-dev.in": "9b767bb9638c75eb9b38c3801c36bb181598d2b9259e6a9a76d52ab7cdce3079",
+      "requirements-dev.txt": "695507788324a1ebd967f81a76a17de15de87c1237eb60eedc806ddbd26746e2",
+      "requirements-rejection.in": "5090674543e03862638af5904d43c0a6939664e31bf586cfdebe43619feee827",
+      "requirements-rejection.txt": "d2334919d6476274e455a23d3828480b3b41b4654cea0f4a6f126b08f9a34137",
+      "workflow-provenance.json": "58896fb2f66f10f01965634d3b360d059e9690a62a6289bf58e972f7c8f1f5ad"
     },
     "installed_metadata_sha256": {
       "arrow-1.4.0.dist-info/METADATA": "36407a40cd6a7f3147f8c8ab802d516fb4c152d7e2aabab52718ff3407a1706d",
@@ -3765,7 +3763,7 @@
       "charset_normalizer-3.5.2.dist-info/METADATA": "89ce6362bb7be88558f4be99a98f5d1b4da93d19cd0323e5ee0bac05cf883dfb",
       "click-8.5.0.dist-info/METADATA": "e87bce0bd194de70dfb8e708e0a6b0483009f25611804eaf87bfeb63e6c20501",
       "colorama-0.4.6.dist-info/METADATA": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc",
-      "coverage-7.16.2.dist-info/METADATA": "a5447449aa5b0b5a8b7c6a800434623a70c316750fcdde7ebd5b0b41fe756f99",
+      "coverage-7.17.3.dist-info/METADATA": "ac6938a9d5c0b269d71e8bb739da11ef9fabf4f25f944b4d9cd5025d4873354c",
       "cyclonedx_bom-7.5.0.dist-info/METADATA": "54ad9c010940e946c70392463c63449f7b608ca6ca91523d387989f5130875a5",
       "cyclonedx_python_lib-11.12.0.dist-info/METADATA": "c7ce95aa4f8d1a8b762354ef93d6e3ec72cfd01ecf1db7ebb7997fd0b6568251",
       "defusedxml-0.7.1.dist-info/METADATA": "369d3cef64870daf849fba711cb8d05a7efe3c8d9ab0f763adc34079fe378bb1",
@@ -3787,7 +3785,7 @@
       "librt-0.16.0.dist-info/METADATA": "d8d86b1900c9bd2deee1d47b226769832d9854dba7911e07637873a142e88c1a",
       "license_expression-30.4.4.dist-info/METADATA": "1f8fc95adb7c2fead6d6b52cc2da09d4177b24bfac067f7a4dbdc666e72495fb",
       "lxml-6.1.3.dist-info/METADATA": "aad89f8107bc74045b86c9b7f7c0984196102520dd7faed5e4e45693b7c315ef",
-      "markdown-3.11.dist-info/METADATA": "84a4d674fdc3fc155d45301db416b52c4268e9d6def1a06e186c25472fbbbcb8",
+      "markdown-3.11.3.dist-info/METADATA": "906385e1715d9d55b69b1e0987c6a6a01249526f3961981cf431951ca3ed10a3",
       "markdown_it_py-4.2.0.dist-info/METADATA": "72c36ff516755443b1ecb61e17b2567a990230b49a504b0eb0c42d5f82448a9c",
       "markupsafe-3.0.3.dist-info/METADATA": "12b4cc61a7fa288cf7667ee3f213786d9619db57fb33ff6f934afbcb5c12ec81",
       "mdurl-0.1.2.dist-info/METADATA": "b53b29d48f499367053fda3c81e7ce27d2558380ebbf83e66023b02eb7ddd25d",
@@ -3836,15 +3834,15 @@
       "rfc3987_syntax-1.1.0.dist-info/METADATA": "7a518ae5bb5685568b537061e8207a4dbba766ae785b16ad26d930ad3853cb0d",
       "rich-15.0.0.dist-info/METADATA": "fad34fc603fac4481bf81f8dd629492fc302c0ec31909c86644751512afb2e3b",
       "rpds_py-2026.6.3.dist-info/METADATA": "f8be7b17da3980b2c48596941411a43c70ac41b1e2d530aa531f2c15eab2eb1c",
-      "ruff-0.16.10.dist-info/METADATA": "2f914c8907d59fc48255be1689e1edca6679a52962fa321fb6ddea08b4a25046",
+      "ruff-0.17.6.dist-info/METADATA": "1c69fd41fc379184e6a05c90249589cf7289fb6548219aba2ea5a53594bcdad8",
       "six-1.17.0.dist-info/METADATA": "562042078c2752549f6d8a7c86dbc5dd708088a7be6d80672ec7b07100b72468",
       "sortedcontainers-2.4.0.dist-info/METADATA": "eedf115109e215001e904da0882851beae50b03c0b0161a8b9e74b7cfd679473",
       "stevedore-5.9.1.dist-info/METADATA": "96c8d2d90ab8173cd5cbf5045b8dec06bff69286059bda12d4755201b5ceea82",
       "tomli-2.4.1.dist-info/METADATA": "1428a97e0c90b9ed2958e9e487db976c4c450932f7334630aebb5bc04e01aa59",
       "tomli_w-1.2.0.dist-info/METADATA": "66e81ac2e41775b5ebddcfbb9f4ae77158e4c5739fd52d231e14f2fffda9c8de",
       "tomlkit-0.15.1.dist-info/METADATA": "752d0210341ae500e12ae384ebb8c287a76a00cbac2d41eb86aba2622dabaaad",
-      "types_jsonschema-4.26.0.20260518.dist-info/METADATA": "7af18c9d3615313f0ac672f074ca2e53c3db69613a802ff7935d90dbeba56063",
-      "types_markdown-3.10.2.20260712.dist-info/METADATA": "fee42e3e71c4a1e1637f0d7a2b30231a5ac535eb5668d684f7c79f657051a0d3",
+      "types_jsonschema-4.26.0.20261006.dist-info/METADATA": "d884e5d020cc748715369e92fd4a49bd273980ff4e7f5864f3575d4c1f190da6",
+      "types_markdown-3.11.3.20261108.dist-info/METADATA": "d82dc11e03fc12b446747bce63cc06f134301dfe92d7b6c4c9cd9cb384640ebb",
       "types_pyyaml-6.0.12.20260906.dist-info/METADATA": "88dbaba05733416a205eda9779181559f23ead8be650dfdbb887dd3bd0fbd428",
       "typing_extensions-4.16.0.dist-info/METADATA": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
       "tzdata-2026.4.dist-info/METADATA": "b022fde14c390c66d53c9cbccf614ebfa7224c453b1b5bec11f2923beaa7c96a",

@@ -33,3 +33,7 @@ SNN-DIVERGENCE-HARNESS — repository foundation
 - Added dedicated real inventory and orchestration tests, source-selected working-tree secret projection, native API documentation and development-ecosystem update configuration.
 - Documented the implemented validation components and their actual trust boundaries separately from the planned model runtime.
 - Constrained isolated source-build dependencies with the selected hash-locked development graph in local and prepared CI bootstrap commands.
+
+### Changed
+
+- The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, markdown to 3.11.3, ruff to 0.17.6, types-jsonschema to 4.26.0.20261006 and types-markdown to 3.11.3.20261108; the rejection lock moves coverage to 7.17.3; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
