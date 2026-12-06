@@ -33,6 +33,7 @@ SNN-DIVERGENCE-HARNESS — repository foundation
 - Added dedicated real inventory and orchestration tests, source-selected working-tree secret projection, native API documentation and development-ecosystem update configuration.
 - Documented the implemented validation components and their actual trust boundaries separately from the planned model runtime.
 - Constrained isolated source-build dependencies with the selected hash-locked development graph in local and prepared CI bootstrap commands.
+- The development lock moves filelock from 4.2.1 to 4.3.0, which fixes the 30 security advisories pip-audit reports for 4.2.1 (filelock is a development tool dependency). The dependency receipt records what moved, and every pinned digest follows the changed files.
 
 ### Changed
 
