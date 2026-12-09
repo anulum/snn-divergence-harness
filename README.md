@@ -20,6 +20,7 @@ SNN-DIVERGENCE-HARNESS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/snn-divergence-harness)](https://api.reuse.software/info/github.com/anulum/snn-divergence-harness)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17641/badge)](https://www.bestpractices.dev/projects/17641)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24989077.svg)](https://doi.org/10.5281/zenodo.24989077)
 
 SNN Divergence Harness is being built to locate and explain differences between spiking-model executions. The repository currently contains seven repository controls covering metadata, attribution, workflows, dependency alignment, documentation, capability inventory and preflight orchestration, plus a selected native-tool bootstrap. Their full foundation qualification remains in progress. It has no executable model driver, installed package, public run command or qualified numerical result.
 
@@ -37,7 +38,7 @@ See [architecture](ARCHITECTURE.md), [validation status](VALIDATION.md), [planne
 
 ## Licence and contact
 
-Source is licensed under [AGPL-3.0-or-later](LICENSE). Commercial licensing is available from Miroslav Šotek, ANULUM: protoscience@anulum.li. See [NOTICE.md](NOTICE.md) for attribution and third-party rights. No release, DOI, hosted service, benchmark or device qualification is advertised.
+Source is licensed under [AGPL-3.0-or-later](LICENSE). Commercial licensing is available from Miroslav Šotek, ANULUM: protoscience@anulum.li. See [NOTICE.md](NOTICE.md) for attribution and third-party rights. No hosted service, benchmark or device qualification is advertised.
 
 <!-- standards:start -->
 <!-- tier0v2:hand-written pending-regeneration -->
