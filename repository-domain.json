@@ -13,10 +13,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SNN-DIVERGENCE-HARNESS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "9b9ec8e2f7a577762c29e3d53cc397df4c7a909dde3b44ce7e2e6cb3c04292dd",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "f4d7811401317744c0475a4425700f329dc790a9482aeb71233ffce4c9c382ff",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
